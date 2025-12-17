@@ -1,0 +1,7 @@
+body { -webkit-font-smoothing: antialiased; }
+#products-table img { width: 80px; height: 48px; object-fit: cover; border-radius: 6px; }
+#history div { border-bottom: 1px solid rgba(0,0,0,0.05); padding: 8px 0; }
+
+@media (max-width: 768px) {
+  #products-table td:nth-child(1), #products-table th:nth-child(1) { display: none; }
+}

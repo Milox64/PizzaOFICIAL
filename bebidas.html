@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bebidas - Pizzas Nirvana La López</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="nirvabot.css">
+</head>
+<body class="bg-red-600 text-white font-sans">
+
+    <header class="bg-orange-600 p-4 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-3xl font-bold">Pizzas Nirvana La López</h1>
+            <button id="hamburger" class="text-white focus:outline-none md:hidden">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+            <nav id="nav-menu" class="hidden md:flex space-x-4">
+                <a href="index.html" class="hover:text-yellow-300 transition">Inicio</a>
+                <a href="pizzas.html" class="hover:text-yellow-300 transition">Pizzas</a>
+                <a href="hamburguesas.html" class="hover:text-yellow-300 transition">Hamburguesas</a>
+                <a href="contacto.html" class="hover:text-yellow-300 transition">Contacto</a>
+                <a href="gestion.html" class="hover:text-yellow-300 transition">Gestión</a>
+            </nav>
+        </div>
+    </header>
+
+ 
+    <section class="p-8 animate-fade-in">
+        <h2 class="text-4xl font-bold text-center mb-10 text-yellow-400 animate-slide-in-down">Menú de Bebidas</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up">
+                <img src="images/Coca-Cola.jpeg" alt="Coca-Cola" class="w-full h-48 object-cover rounded-lg mb-4 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Coca-Cola</h3>
+                <p class="text-red-700 mb-2">Refresco clásico con gas, servido bien frío</p>
+                <p class="text-red-700 font-bold">$2.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Coca-Cola" data-price="2.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Sprite.jpeg" alt="Sprite" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Sprite</h3>
+                <p class="text-red-700 mb-2">Refresco de lima-limón, refrescante y burbujeante</p>
+                <p class="text-red-700 font-bold">$2.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Sprite" data-price="2.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Fanta.jpeg" alt="Fanta" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Fanta</h3>
+                <p class="text-red-700 mb-2">Refresco de naranja con gas, dulce y refrescante</p>
+                <p class="text-red-700 font-bold">$2.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Fanta" data-price="2.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Limon.jpeg" alt="Limonada Fresca" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Agua de Limón</h3>
+                <p class="text-red-700 mb-2">Preparada al momento con limones naturales</p>
+                <p class="text-red-700 font-bold">$3.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Limonada Fresca" data-price="3.49">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Jarrito.jpeg" alt="Naranjada Natural" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Jarrito de Naranja </h3>
+                <p class="text-red-700 mb-2">Refresco de naranja</p>
+                <p class="text-red-700 font-bold">$3.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Naranjada Natural" data-price="3.49">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Bonafont.jpeg" alt="Agua Bonafont" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Agua Bonafont</h3>
+                <p class="text-red-700 mb-2">Agua natural</p>
+                <p class="text-red-700 font-bold">$1.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Agua Mineral" data-price="1.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Boing de Mango.jpeg" alt="Agua Natural" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Boing de Mango</h3>
+                <p class="text-red-700 mb-2">Jugo de mango refrescando</p>
+                <p class="text-red-700 font-bold">$1.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Agua Natural" data-price="1.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Mundet.jpeg" alt="Té Frío" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Mundet</h3>
+                <p class="text-red-700 mb-2">Refresco con gas refresacante</p>
+                <p class="text-red-700 font-bold">$2.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Té Frío" data-price="2.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Jamaica.jpeg" alt="Agua de Jamaica" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Agua de Jamaica</h3>
+                <p class="text-red-700 mb-2">Bebida tradicional de flor de jamaica</p>
+                <p class="text-red-700 font-bold">$2.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Agua de Jamaica" data-price="2.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Horchata.jpeg" alt="Horchata" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Agua de Horchata </h3>
+                <p class="text-red-700 mb-2">Bebida tradicional de arroz con canela</p>
+                <p class="text-red-700 font-bold">$2.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Horchata" data-price="2.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/pepsi.jpeg" alt="Pepsi" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Pepsi</h3>
+                <p class="text-red-700 mb-2">Refresco de cola alternativo</p>
+                <p class="text-red-700 font-bold">$2.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Pepsi" data-price="2.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Cerveza.jpeg" alt="Cerveza" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Cerveza</h3>
+                <p class="text-red-700 mb-2">Cerveza nacional o importada</p>
+                <p class="text-red-700 font-bold">$4.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Cerveza" data-price="4.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Sangria.jpeg" alt="Sangria" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Sangría</h3>
+                <p class="text-red-700 mb-2">Sangría casera de vino</p>
+                <p class="text-red-700 font-bold">$4.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Smoothie" data-price="4.49">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Manzanita.jpeg" alt="Manzanita" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Manzanita Sol </h3>
+                <p class="text-red-700 mb-2">Malteada de vainilla, chocolate o fresa</p>
+                <p class="text-red-700 font-bold">$4.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Malteada" data-price="4.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300">
+                <img src="images/Jarrito Tamarindo.jpeg" alt="Tamarindo" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Jarrito de Tamarindo</h3>
+                <p class="text-red-700 mb-2">Refresco resfrescante</p>
+                <p class="text-red-700 font-bold">$2.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Café" data-price="2.49">Agregar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrito -->
+    <section class="p-8 bg-orange-500 animate-fade-in">
+        <h2 class="text-4xl font-bold text-center mb-6">Tu Carrito</h2>
+        <div id="carrito" class="max-w-lg mx-auto bg-red-700 p-4 rounded-lg shadow-lg"></div>
+    </section>
+
+    <!-- Ticket -->
+    <section class="p-8 animate-fade-in">
+        <h2 class="text-4xl font-bold text-center mb-6">Ticket</h2>
+        <div id="ticket" class="max-w-lg mx-auto bg-yellow-500 p-8 rounded-lg shadow-lg text-black">
+            <h3 class="text-2xl font-bold text-center mb-4">Pizzas Nirvana La López</h3>
+            <p class="text-center">Dirección: Av. López Mateos 123</p>
+            <p class="text-center">Tel: +52 123 456 7890</p>
+            <p class="text-center">Fecha: <span id="fecha"></span></p>
+            <ul id="ticket-items" class="my-4"></ul>
+            <p class="text-right font-bold">Total: $<span id="total">0.00</span></p>
+            <button id="imprimir-ticket" class="bg-red-700 text-white py-2 px-4 rounded hover:bg-red-800 w-full mt-4">Imprimir Ticket</button>
+        </div>
+    </section>
+
+    <!-- Espacio adicional antes del footer -->
+    <div class="py-40"></div>
+
+    <!-- Footer -->
+    <footer class="bg-red-700 p-4 text-center text-yellow-300">
+        <p>&copy; 2025 Pizzas Nirvana La López</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- Chatbot NirvaBot (fragmento insertado) -->
+    <div id="nirvabot-toggle" aria-label="Abrir chat" role="button">
+        <img src="Logotipo chatbot.png" alt="NirvaBot" id="nirvabot-toggle-img">
+    </div>
+
+    <div id="nirvabot-container" aria-hidden="true">
+        <div class="header">
+            <div>
+                <div style="font-size:18px;font-weight:bold;">NirvaBot - Tu Pizzero Virtual</div>
+                <div style="font-size:11px;margin-top:3px;">Pizzas Nirvana La López</div>
+            </div>
+            <button id="nirvabot-close" aria-label="Cerrar chat">✕</button>
+        </div>
+
+        <div id="nirvabot-messages" role="log" aria-live="polite"></div>
+
+        <div class="composer">
+            <input type="text" id="nirvabot-input" aria-label="Mensaje al chatbot" placeholder="Escribe aquí...">
+            <button id="nirvabot-send">Enviar</button>
+        </div>
+    </div>
+
+    <script src="nirvabot.js" defer></script>
+</body>
+</html>

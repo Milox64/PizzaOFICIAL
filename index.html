@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzas Nirvana La López</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="nirvabot.css">
+</head>
+<body class="bg-red-600 text-white font-sans">
+
+    <header class="bg-orange-600 p-4 shadow-2xl fixed w-full top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="logotipo.jpg" alt="Logo Pizza" class="w-12 h-12 mr-3">
+                <h1 class="text-3xl font-bold text-yellow-400">Pizzas Nirvana La López</h1>
+            </div>
+            <button id="hamburger" class="text-white focus:outline-none md:hidden">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+            <nav id="nav-menu" class="hidden md:flex space-x-6 text-lg">
+                <a href="index.html" class="hover:text-yellow-300 transition transform hover:scale-110">Inicio</a>
+                <a href="pizzas.html" class="hover:text-yellow-300 transition transform hover:scale-110">Pizzas</a>
+                <a href="bebidas.html" class="hover:text-yellow-300 transition transform hover:scale-110">Bebidas</a>
+                <a href="contacto.html" class="hover:text-yellow-300 transition transform hover:scale-110">Contacto</a>
+                <a href="gestion.html" class="hover:text-yellow-300 transition transform hover:scale-110">Gestión</a>
+                <a href="hamburguesas.html" class="hover:text-yellow-300 transition transform hover:scale-110">Hamburguesas</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <div class="pt-24"></div>
+
+   
+    <section class="bg-gradient-to-r from-orange-500 to-red-700 text-center p-16">
+        <img src="logotipo.jpg" alt="Logo Pizza" class="w-24 h-24 mx-auto mb-4 animate-bounce">
+        <h2 class="text-5xl font-bold text-yellow-400 mb-4 drop-shadow-lg animate-slide-in-down">Pizzas Nirvana La López</h2>
+        <p class="text-2xl font-bold text-yellow-200 max-w-2xl mx-auto animate-slide-in-up">
+            ¡La pizza que te lleva al siguiente nivel!  
+            <span class="block mt-2 text-yellow-100">Masa crujiente, ingredientes frescos y sabor que explota en tu boca.</span>
+    </section>
+
+    
+    <section class="bg-yellow-500 text-red-800 p-8 text-center animate-pulse">
+    <h3 class="text-4xl font-bold mb-2 animate-swing">Paquetes</h3>
+    <img src="paquetes/paquete1.png" alt="Paquetes" class="w-48 h-48 mx-auto mb-4 border-4 border-red-800 animate-float">
+    <img src="paquetes/paquete2.png" alt="Paquetes" class="w-48 h-48 mx-auto mb-4 border-4 border-red-800 animate-float-left">
+    <img src="paquetes/paquete3.png" alt="Paquetes" class="w-48 h-48 mx-auto mb-4 border-4 border-red-800 animate-float-right">
+    <img src="paquetes/paquete4.png" alt="Paquetes" class="w-48 h-48 mx-auto mb-4 border-4 border-red-800 animate-float">
+        <p class="text-2xl font-bold animate-heartbeat">Promociones</p>
+        <p class="text-lg">Nuestros mejores paquetes con buenos precios</p>
+    </section>
+
+    <section class="p-8">
+        <h2 class="text-4xl font-bold text-center mb-10 text-yellow-400 animate-slide-in-down">Nuestros 15 Éxitos</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up">
+                <img src="images/Hawaina.jpeg" alt="Pizza Hawaiana" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Pizza Hawaiana</h3>
+                <p class="text-red-700 mb-1">Jamón y piña sobre salsa de tomate casera.</p>
+                <p class="text-red-700 font-bold">$12.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Pizza Hawaiana" data-price="12.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 0.1s;">
+                <img src="images/Peperoni.jpeg" alt="Pizza Pepperoni" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Pizza Pepperoni</h3>
+                <p class="text-red-700 mb-1">Generosa porción de pepperoni y mucho queso.</p>
+                <p class="text-red-700 font-bold">$13.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Pizza Pepperoni" data-price="13.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 0.2s;">
+                <img src="images/Vegetariana.jpeg" alt="Pizza Vegetariana" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Pizza Vegetariana</h3>
+                <p class="text-red-700 mb-1">Champiñones, pimientos y aceitunas frescas.</p>
+                <p class="text-red-700 font-bold">$11.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Pizza Vegetariana" data-price="11.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 0.3s;">
+                <img src="images/Coca-Cola.jpeg" alt="Coca-Cola" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Coca-Cola</h3>
+                <p class="text-red-700 mb-1">Botella fría.</p>
+                <p class="text-red-700 font-bold">$2.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Refresco Cola" data-price="2.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 0.4s;">
+                <img src="images/Sprite.jpeg" alt="Sprite" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Sprite</h3>
+                <p class="text-red-700 mb-1">Botella fría y refrescante</p>
+                <p class="text-red-700 font-bold">$3.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Jugo de Naranja" data-price="3.49">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 0.5s;">
+                <img src="images/Margarita.jpeg" alt="Pizza Margarita" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Pizza Margarita</h3>
+                <p class="text-red-700 mb-1">Tomate fresco, albahaca y mozzarella.</p>
+                <p class="text-red-700 font-bold">$10.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Pizza Margarita" data-price="10.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 0.6s;">
+                <img src="images/Boing de Mango.jpeg" alt="Boing" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Boing de Mango</h3>
+                <p class="text-red-700 mb-1">Jugo de mango refrescante.</p>
+                <p class="text-red-700 font-bold">$1.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Agua Mineral" data-price="1.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 0.7s;">
+                <img src="images/Cuatro_quesos.jpeg" alt="Pizza Cuatro Quesos" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Pizza Cuatro Quesos</h3>
+                <p class="text-red-700 mb-1">Mozzarella, gorgonzola, parmesano y provolone.</p>
+                <p class="text-red-700 font-bold">$14.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Pizza Cuatro Quesos" data-price="14.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 0.8s;">
+                <img src="images/Limon.jpeg" alt="Limón" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Agua de Limón</h3>
+                <p class="text-red-700 mb-1">Agua de Limón casera, ideal para acompañar tu pizza.</p>
+                <p class="text-red-700 font-bold">$3.29</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Limonada" data-price="3.29">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 0.9s;">
+                <img src="images/Mexicana.jpeg" alt="Pizza Mexicana" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Pizza Mexicana</h3>
+                <p class="text-red-700 mb-1">Jalapeños, carne molida y pico de gallo.</p>
+                <p class="text-red-700 font-bold">$13.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Pizza Mexicana" data-price="13.49">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 1s;">
+                <img src="images/Manzanita.jpeg" alt="Manzanita Sol" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Manzanita Sol</h3>
+                <p class="text-red-700 mb-1">Refresco de manzana.</p>
+                <p class="text-red-700 font-bold">$2.89</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Té Helado" data-price="2.89">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 1.1s;">
+                <img src="images/BBQ.jpeg" alt="Pizza BBQ Chicken" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Pizza BBQ Chicken</h3>
+                <p class="text-red-700 mb-1">Pollo a la barbacoa con cebolla caramelizada.</p>
+                <p class="text-red-700 font-bold">$15.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Pizza BBQ Chicken" data-price="15.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 1.2s;">
+                <img src="images/Jamaica.jpeg" alt="Agua de Horchata" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Agua de Jamaica</h3>
+                <p class="text-red-700 mb-1">Bebida tradicional.</p>
+                <p class="text-red-700 font-bold">$3.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Agua de Horchata" data-price="3.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 1.3s;">
+                <img src="images/suprema.jpeg" alt="Pizza Suprema" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Pizza Suprema</h3>
+                <p class="text-red-700 mb-1">Pepperoni, jamón, champiñones y aceitunas.</p>
+                <p class="text-red-700 font-bold">$16.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Pizza Suprema" data-price="16.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-110 hover:shadow-orange-600 transition-all duration-300 animate-slide-in-up" style="animation-delay: 1.4s;">
+                <img src="images/Mundet.jpeg" alt="Smoothie Fresa" class="w-full h-40 object-cover rounded-lg mb-3 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Mundet</h3>
+                <p class="text-red-700 mb-1">Refresco Sidral.</p>
+                <p class="text-red-700 font-bold">$4.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Smoothie Fresa" data-price="4.99">Agregar</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="p-8 bg-orange-500 animate-slide-in-up">
+        <h2 class="text-4xl font-bold text-center mb-6 text-yellow-400 animate-bounce">Tu Pedido</h2>
+        <div id="carrito" class="max-w-2xl mx-auto bg-red-700 p-6 rounded-xl shadow-2xl mb-6 animate-pulse-soft"></div>
+
+        <div class="max-w-2xl mx-auto flex items-center justify-between space-x-3 mb-6 animate-slide-in-left">
+            <select id="payment-method" class="p-2 rounded text-red-800">
+                <option value="domicilio">Entrega a Domicilio</option>
+                <option value="local">Retirar en Local</option>
+                <option value="eventos">Eventos y Catering</option>
+            </select>
+            <button id="checkout-btn" class="bg-yellow-400 text-red-800 py-2 px-4 rounded font-bold hover:animate-heartbeat">Pagar</button>
+            <button id="clear-cart" class="bg-gray-300 text-red-800 py-2 px-4 rounded hover:animate-wobble">Vaciar carrito</button>
+        </div>
+
+        <div id="ticket" class="max-w-2xl mx-auto bg-yellow-400 p-8 rounded-xl shadow-2xl text-red-800 animate-slide-in-right">
+            <div class="text-center mb-4">
+                <img src="https://img.icons8.com/fluency/48/000000/pizza.png" alt="Logo" class="w-12 h-12 mx-auto mb-2">
+                <h3 class="text-3xl font-bold">Pizzas Nirvana La López</h3>
+                <p class="font-semibold">Av. López Mateos 123, CDMX</p>
+                <p class="font-semibold">Tel: +52 123 456 7890</p>
+                <p>Fecha: <span id="fecha" class="font-bold"></span></p>
+            </div>
+            <ul id="ticket-items" class="my-6 space-y-2"></ul>
+            <p class="text-right text-xl font-bold">Total: $<span id="total">0.00</span></p>
+            <button id="imprimir-ticket" class="bg-red-700 text-white py-3 px-6 rounded-full w-full mt-6 text-lg font-bold hover:bg-red-800 transition shadow-lg">IMPRIMIR TICKET</button>
+        </div>
+    </section>
+
+
+    <div class="py-40"></div>
+
+    <footer class="bg-red-800 p-6 text-center text-yellow-300">
+        <p class="text-lg">&copy; 2025 Pizzas Nirvana La López</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- Chatbot NirvaBot (fragmento insertado) -->
+    <div id="nirvabot-toggle" aria-label="Abrir chat" role="button">
+        <img src="Logotipo chatbot.png" alt="NirvaBot" id="nirvabot-toggle-img">
+    </div>
+
+    <div id="nirvabot-container" aria-hidden="true">
+        <div class="header">
+            <div>
+                <div style="font-size:18px;font-weight:bold;">NirvaBot - Tu Pizzero Virtual</div>
+                <div style="font-size:11px;margin-top:3px;">Pizzas Nirvana La López</div>
+            </div>
+            <button id="nirvabot-close" aria-label="Cerrar chat">✕</button>
+        </div>
+
+        <div id="nirvabot-messages" role="log" aria-live="polite"></div>
+
+        <div class="composer">
+            <input type="text" id="nirvabot-input" aria-label="Mensaje al chatbot" placeholder="Escribe aquí...">
+            <button id="nirvabot-send">Enviar</button>
+        </div>
+    </div>
+
+    <script src="nirvabot.js" defer></script>
+</body>
+</html>

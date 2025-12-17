@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamburguesas - Pizzas Nirvana La López</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="nirvabot.css">
+</head>
+<body class="bg-red-600 text-white font-sans">
+    <!-- Header -->
+    <header class="bg-orange-600 p-4 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-3xl font-bold">Pizzas Nirvana La López</h1>
+            <button id="hamburger" class="text-white focus:outline-none md:hidden">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+            <nav id="nav-menu" class="hidden md:flex space-x-4">
+                <a href="index.html" class="hover:text-yellow-300 transition">Inicio</a>
+                <a href="pizzas.html" class="hover:text-yellow-300 transition">Pizzas</a>
+                <a href="bebidas.html" class="hover:text-yellow-300 transition">Bebidas</a>
+                <a href="contacto.html" class="hover:text-yellow-300 transition">Contacto</a>
+                <a href="gestion.html" class="hover:text-yellow-300 transition">Gestión</a>
+                <a href="hamburguesas.html" class="hover:text-yellow-300 transition">Hamburguesas</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Menú Hamburguesas con animaciones -->
+    <section class="p-8 animate-fade-in">
+        <h2 class="text-4xl font-bold text-center mb-6 animate-slide-in-down">Menú de Hamburguesas</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300 animate-slide-in-up">
+                <img src="menu/clasica.jpeg" alt="Hamburguesa Clásica" class="w-full h-48 object-cover rounded-lg mb-4 hover:animate-float">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa Clásica</h3>
+                <p class="text-red-700 mb-2">Carne de res, queso cheddar, lechuga, tomate y nuestra salsa especial.</p>
+                <p class="text-red-700 font-bold">$8.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa Clásica" data-price="8.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300">
+                <img src="menu/BQQ.jpeg" alt="Hamburguesa BBQ" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa BBQ</h3>
+                <p class="text-red-700 mb-2">Carne jugosa con salsa BBQ, aros de cebolla y queso ahumado.</p>
+                <p class="text-red-700 font-bold">$9.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa BBQ" data-price="9.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300">
+                <img src="menu/Hamburguesa Vegetariana.jpeg" alt="Hamburguesa Vegetariana" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa Vegetariana</h3>
+                <p class="text-red-700 mb-2">Patty vegetal a la parrilla, queso vegano, lechuga y pico de gallo.</p>
+                <p class="text-red-700 font-bold">$7.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa Vegetariana" data-price="7.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300">
+                <img src="menu/Hamburguesa Doble.jpeg" alt="Hamburguesa Doble" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa Doble</h3>
+                <p class="text-red-700 mb-2">Dos jugosos patties, doble queso y cebolla caramelizada.</p>
+                <p class="text-red-700 font-bold">$11.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa Doble" data-price="11.49">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300">
+                <img src="menu/Hamburguesa Bacon.jpeg" alt="Hamburguesa con Bacon" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa Bacon</h3>
+                <p class="text-red-700 mb-2">Tiras crujientes de bacon, queso cheddar y salsa ranchera.</p>
+                <p class="text-red-700 font-bold">$10.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa Bacon" data-price="10.49">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300">
+                <img src="menu/Hamburguesa de Pollo.jpeg" alt="Hamburguesa de Pollo" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa de Pollo</h3>
+                <p class="text-red-700 mb-2">Pechuga a la parrilla, lechuga, tomate y alioli casero.</p>
+                <p class="text-red-700 font-bold">$9.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa de Pollo" data-price="9.49">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300">
+                <img src="menu/Hamburguesa Mexicana.jpeg" alt="Hamburguesa Mexicana" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa Mexicana</h3>
+                <p class="text-red-700 mb-2">Con jalapeños, guacamole y salsa chipotle.</p>
+                <p class="text-red-700 font-bold">$10.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa Mexicana" data-price="10.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300">
+                <img src="menu/Hamburguesa Italiana.jpeg" alt="Hamburguesa Italiana" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa Italiana</h3>
+                <p class="text-red-700 mb-2">Jamón, queso provolone y pesto casero.</p>
+                <p class="text-red-700 font-bold">$10.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa Italiana" data-price="10.49">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300">
+                <img src="menu/Hamburguesa Blue Cheese.jpeg" alt="Hamburguesa Blue Cheese" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa Blue Cheese</h3>
+                <p class="text-red-700 mb-2">Queso azul, cebolla caramelizada y rúcula.</p>
+                <p class="text-red-700 font-bold">$11.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa Blue Cheese" data-price="11.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300">
+                <img src="menu/amburguesa Teriyaki.jpeg" alt="Hamburguesa Teriyaki" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa Teriyaki</h3>
+                <p class="text-red-700 mb-2">Salsa teriyaki, piña a la plancha y mayonesa japonesa.</p>
+                <p class="text-red-700 font-bold">$10.99</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa Teriyaki" data-price="10.99">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300">
+                <img src="menu/Hamburguesa Hawaiana.jpeg" alt="Hamburguesa Hawaiana" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa Hawaiana</h3>
+                <p class="text-red-700 mb-2">Piña a la plancha, jamón, queso y salsa agridulce.</p>
+                <p class="text-red-700 font-bold">$10.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa Hawaiana" data-price="10.49">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300">
+                <img src="menu/Hamburguesa Queso Extra.jpeg" alt="Hamburguesa Queso Extra" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa Queso Extra</h3>
+                <p class="text-red-700 mb-2">Triple porción de queso fundido para los amantes del queso.</p>
+                <p class="text-red-700 font-bold">$11.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa Queso Extra" data-price="11.49">Agregar</button>
+            </div>
+
+            <div class="bg-yellow-400 p-5 rounded-xl shadow-2xl hover:scale-105 transition-all duration-300">
+                <img src="menu/Hamburguesa Vegetal Gourmet.jpeg" alt="Hamburguesa Vegetal Gourmet" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold text-red-800">Hamburguesa Vegetal Gourmet</h3>
+                <p class="text-red-700 mb-2">Patty de quinoa y garbanzo, aderezo de tahini y brotes frescos.</p>
+                <p class="text-red-700 font-bold">$12.49</p>
+                <button class="add-to-cart bg-red-700 text-white py-2 px-4 rounded mt-2 w-full hover:bg-red-800 transition" data-item="Hamburguesa Vegetal Gourmet" data-price="12.49">Agregar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrito -->
+    <section class="p-8 bg-orange-500 animate-fade-in">
+        <h2 class="text-4xl font-bold text-center mb-6">Tu Carrito</h2>
+        <div id="carrito" class="max-w-lg mx-auto bg-red-700 p-4 rounded-lg shadow-lg"></div>
+    </section>
+
+    <!-- Ticket -->
+    <section class="p-8 animate-fade-in">
+        <h2 class="text-4xl font-bold text-center mb-6">Ticket</h2>
+        <div id="ticket" class="max-w-lg mx-auto bg-yellow-500 p-8 rounded-lg shadow-lg text-black">
+            <h3 class="text-2xl font-bold text-center mb-4">Pizzas Nirvana La López</h3>
+            <p class="text-center">Dirección: Av. López Mateos 123</p>
+            <p class="text-center">Tel: +52 123 456 7890</p>
+            <p class="text-center">Fecha: <span id="fecha"></span></p>
+            <ul id="ticket-items" class="my-4"></ul>
+            <p class="text-right font-bold">Total: $<span id="total">0.00</span></p>
+            <button id="imprimir-ticket" class="bg-red-700 text-white py-2 px-4 rounded hover:bg-red-800 w-full mt-4">Imprimir Ticket</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-red-700 p-4 text-center">
+        <p>&copy; 2025 Pizzas Nirvana La López</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- Chatbot NirvaBot (fragmento insertado) -->
+    <div id="nirvabot-toggle" aria-label="Abrir chat" role="button">
+        <img src="Logotipo chatbot.png" alt="NirvaBot" id="nirvabot-toggle-img">
+    </div>
+
+    <div id="nirvabot-container" aria-hidden="true">
+        <div class="header">
+            <div>
+                <div style="font-size:18px;font-weight:bold;">NirvaBot - Tu Pizzero Virtual</div>
+                <div style="font-size:11px;margin-top:3px;">Pizzas Nirvana La López</div>
+            </div>
+            <button id="nirvabot-close" aria-label="Cerrar chat">✕</button>
+        </div>
+
+        <div id="nirvabot-messages" role="log" aria-live="polite"></div>
+
+        <div class="composer">
+            <input type="text" id="nirvabot-input" aria-label="Mensaje al chatbot" placeholder="Escribe aquí...">
+            <button id="nirvabot-send">Enviar</button>
+        </div>
+    </div>
+
+    <script src="nirvabot.js" defer></script>
+</body>
+</html>
